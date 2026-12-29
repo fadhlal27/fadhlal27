@@ -54,9 +54,16 @@ status     : "Wrapped up in code."
 ### `> 04 // PROGRESS_&_TELEMETRY`
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=fadhlal27&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d100f&title_color=d9b24c&icon_color=b3262a&text_color=efe7d6&ring_color=1f5e3b&border_radius=0" alt="GitHub Stats fadhlal27" />
-  <img height="175" src="https://github-readme-streak-stats.herokuapp.com/?user=fadhlal27&hide_border=true&background=0d100f&ring=b3262a&fire=d9b24c&currStreakLabel=efe7d6&sideLabels=efe7d6&currStreakNum=efe7d6&sideNums=efe7d6&dates=a6947e&border_radius=0" alt="GitHub Streak fadhlal27" />
+  <img src="assets/stats.svg" height="175" alt="GitHub Stats fadhlal27" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=fadhlal27&hide_border=true&background=0d100f&ring=b3262a&fire=d9b24c&currStreakLabel=efe7d6&sideLabels=efe7d6&currStreakNum=efe7d6&sideNums=efe7d6&dates=a6947e&border_radius=0" height="175" alt="GitHub Streak fadhlal27" />
 </div>
+
+<br />
+
+<div align="center">
+  <img src="assets/top-langs.svg" width="440" alt="Top Languages fadhlal27" />
+</div>
+
 
 <br />
 
