@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="218" viewBox="0 0 900 218" role="img" aria-label="Tech stack loadout">
+  <g>
+    
+    <rect width="900" height="218" fill="#161412" />
+    <rect x="4" y="4" width="892" height="210" fill="#0D100F" />
+    <rect x="8" y="8" width="884" height="202" fill="none" stroke="#1F5E3B" stroke-width="2" />
+
+    
+    <rect x="780" y="34" width="18" height="8" fill="#B3262A" />
+    <rect x="798" y="34" width="18" height="8" fill="#EFE7D6" />
+    <rect x="816" y="34" width="18" height="8" fill="#1F5E3B" />
+    <rect x="834" y="34" width="18" height="8" fill="#D9B24C" />
+
+    
+    <rect x="44" y="114" width="812" height="2" fill="#1F5E3B" />
+  </g>
+
+  <style>
+    .lbl {
+      font-family: "Courier New", "DejaVu Sans Mono", Menlo, monospace;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+    }
+    .chip {
+      font-family: "Courier New", "DejaVu Sans Mono", Menlo, monospace;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+    }
+  </style>
+
+  
+  <text x="44" y="42" class="lbl" fill="#D9B24C">// MOBILE &amp; UI/UX</text>
+
+  <g>
+    <rect x="44" y="60" width="110" height="36" fill="#1F5E3B" />
+    <rect x="166" y="60" width="88" height="36" fill="#161412" stroke="#D9B24C" stroke-width="2" />
+    <rect x="266" y="60" width="104" height="36" fill="#B3262A" />
+    <rect x="382" y="60" width="112" height="36" fill="#1F5E3B" />
+    <rect x="506" y="60" width="96" height="36" fill="#D9B24C" />
+    <rect x="614" y="60" width="96" height="36" fill="#161412" stroke="#E28895" stroke-width="2" />
+  </g>
+  <text x="99" y="83" text-anchor="middle" class="chip" fill="#EFE7D6">FLUTTER</text>
+  <text x="210" y="83" text-anchor="middle" class="chip" fill="#D9B24C">DART</text>
+  <text x="318" y="83" text-anchor="middle" class="chip" fill="#EFE7D6">KOTLIN</text>
+  <text x="438" y="83" text-anchor="middle" class="chip" fill="#EFE7D6">ANDROID</text>
+  <text x="554" y="83" text-anchor="middle" class="chip" fill="#0D100F">FIGMA</text>
+  <text x="662" y="83" text-anchor="middle" class="chip" fill="#EFE7D6">CANVA</text>
+
+  
+  <text x="44" y="138" class="lbl" fill="#E28895">// WEB &amp; DEV TOOLS</text>
+
+  <g>
+    <rect x="44" y="154" width="70" height="36" fill="#161412" stroke="#1F5E3B" stroke-width="2" />
+    <rect x="124" y="154" width="88" height="36" fill="#1F5E3B" />
+    <rect x="222" y="154" width="104" height="36" fill="#B3262A" />
+    <rect x="336" y="154" width="104" height="36" fill="#161412" stroke="#EFE7D6" stroke-width="2" />
+    <rect x="450" y="154" width="112" height="36" fill="#1F5E3B" />
+    <rect x="572" y="154" width="96" height="36" fill="#B3262A" />
+    <rect x="678" y="154" width="70" height="36" fill="#D9B24C" />
+    <rect x="758" y="154" width="98" height="36" fill="#161412" stroke="#B3262A" stroke-width="2" />
+  </g>
+  <text x="79" y="177" text-anchor="middle" class="chip" fill="#D9B24C">PHP</text>
+  <text x="168" y="177" text-anchor="middle" class="chip" fill="#EFE7D6">MYSQL</text>
+  <text x="274" y="177" text-anchor="middle" class="chip" fill="#EFE7D6">NODE.JS</text>
+  <text x="388" y="177" text-anchor="middle" class="chip" fill="#EFE7D6">NEXT.JS</text>
+  <text x="506" y="177" text-anchor="middle" class="chip" fill="#EFE7D6">TAILWIND</text>
+  <text x="620" y="177" text-anchor="middle" class="chip" fill="#EFE7D6">DOCKER</text>
+  <text x="713" y="177" text-anchor="middle" class="chip" fill="#0D100F">GIT</text>
+  <text x="807" y="177" text-anchor="middle" class="chip" fill="#EFE7D6">VS CODE</text>
+</svg>
