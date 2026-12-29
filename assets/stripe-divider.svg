@@ -1,1 +1,13 @@
-
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="12" viewBox="0 0 900 12" role="presentation">
+  <defs>
+    <pattern id="divStripe" width="36" height="12" patternUnits="userSpaceOnUse">
+      <rect width="36" height="12" fill="#EFE7D6" />
+      <rect x="0" y="0" width="12" height="6" fill="#B3262A" />
+      <rect x="24" y="0" width="12" height="6" fill="#1F5E3B" />
+      <rect x="6" y="6" width="12" height="6" fill="#1F5E3B" />
+      <rect x="18" y="6" width="12" height="6" fill="#B3262A" />
+      <rect x="16" y="1" width="4" height="4" fill="#D9B24C" />
+    </pattern>
+  </defs>
+  <rect width="900" height="12" fill="url(#divStripe)" />
+</svg>
