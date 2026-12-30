@@ -51,25 +51,10 @@ status     : "Wrapped up in code."
 
 <img src="assets/stripe-divider.svg" width="100%" alt="Stripe divider" />
 
-### `> 04 // PROGRESS_&_TELEMETRY`
-
-<div align="center">
-  <img src="assets/stats.svg" height="175" alt="GitHub Stats fadhlal27" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=fadhlal27&hide_border=true&background=0d100f&ring=b3262a&fire=d9b24c&currStreakLabel=efe7d6&sideLabels=efe7d6&currStreakNum=efe7d6&sideNums=efe7d6&dates=a6947e&border_radius=0" height="175" alt="GitHub Streak fadhlal27" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="assets/top-langs.svg" width="440" alt="Top Languages fadhlal27" />
-</div>
 
 
 <br />
 
-<div align="center">
-  <img width="46%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fadhlal27&layout=compact&langs_count=6&hide_border=true&bg_color=0d100f&title_color=d9b24c&text_color=efe7d6&border_radius=0" alt="Top Languages fadhlal27" />
-</div>
 
 <br />
 
